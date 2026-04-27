@@ -1,0 +1,21 @@
+BRAND_LINKS = {
+    "Nike": "https://www.nike.com/in/",
+    "Adidas": "https://www.adidas.co.in/",
+    "Puma": "https://in.puma.com/",
+    "Zara": "https://www.zara.com/in/",
+    "H&M": "https://www2.hm.com/en_in/index.html",
+    "Levis": "https://levi.in/",
+    "Fossil": "https://www.fossil.in/",
+    "Titan": "https://www.titan.co.in/",
+    "Casio": "https://www.casio.com/in/",
+    "Gucci": "https://www.gucci.com/",
+    "Louis Vuitton": "https://www.louisvuitton.com/",
+    "Samsung": "https://www.samsung.com/in/",
+    "Apple": "https://www.apple.com/in/",
+    "Sony": "https://www.sony.co.in/",
+    "Lakme": "https://www.lakmeindia.com/",
+    "Maybelline": "https://www.maybelline.co.in/",
+    "Loreal": "https://www.lorealparis.co.in/",
+    "Ikea": "https://www.ikea.com/in/en/",
+    "Pepperfry": "https://www.pepperfry.com/"
+}
